@@ -1,6 +1,7 @@
 {
   "name": "rdcm-nation-marketplace",
   "version": "1.0.0",
+  "license": "UNLICENSED",
   "description": "RDCM Nation Gaming Platform - AI Agent Marketplace",
   "homepage": "https://rdcmnation-boop.github.io/gaming-platform/",
   "private": true,

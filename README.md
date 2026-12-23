@@ -1,1 +1,4 @@
 # gaming-platform
+## License and ownership
+
+© 2026 RDCM NATION, INC. All rights reserved. This code, design and content are proprietary and confidential. No copying, modification, distribution or reuse without written permission from RDCM NATION, INC. See [LICENSE](LICENSE).
